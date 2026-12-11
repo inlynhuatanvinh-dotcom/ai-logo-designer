@@ -1,0 +1,23 @@
+export type LogoElement = {
+  id: string;
+  type: "text" | "path" | "circle" | "rect" | "line";
+  text: string | null;
+  d: string | null;
+  x: number;
+  y: number;
+  width: number | null;
+  height: number | null;
+  radius: number | null;
+  x2: number | null;
+  y2: number | null;
+  fontFamily: string | null;
+  fontSize: number | null;
+  fontWeight: string | null;
+  letterSpacing: number | null;
+  anchor: "start" | "middle" | "end" | null;
+  fill: string | null;
+  stroke: string | null;
+  strokeWidth: number | null;
+};
+export type LogoDesign = { name: string; rationale: string; elements: LogoElement[] };
+export type DesignResponse = { designs: [LogoDesign, LogoDesign, LogoDesign] };
